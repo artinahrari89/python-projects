@@ -1,7 +1,0 @@
-username = str(input("نام کاربری خودرا وارد کنید:"))
-email = str(input("ایمیل خود را وارد کنید:"))
-age = int(input("سن خودرا وارد کنید:"))
-print("شما ثبت نام شدید")
-print("نام کاربری:" , username)
-print("ایمیل" , email)
-print("سن" , age)
