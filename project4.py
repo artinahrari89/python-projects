@@ -1,6 +1,0 @@
-name = str(input("enter product name:"))
-code = int(input("enter product code:"))
-price = float(input("enter product price:"))
-print('product name:' , name)
-print('product code:' , code)
-print('product price' , price)
