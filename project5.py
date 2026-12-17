@@ -1,0 +1,6 @@
+full_name = str(input("enter your full name:"))
+university = str(input("enter your university:"))
+subject = str(input("enter your title or subject:"))
+print('your full name:' , full_name)
+print('your university:' , university)
+print('subject of your meeting:', subject)

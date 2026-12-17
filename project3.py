@@ -1,0 +1,6 @@
+name = str(input("enter the product name:"))
+price = float(input("enter the price:"))
+quantity = int(input("enter the available products:"))
+print('product name:', name)
+print('product price:' , price)
+print('product quantity:' , quantity)
