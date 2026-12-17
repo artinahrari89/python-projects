@@ -1,8 +1,0 @@
-customer_name = str(input("enter your name:"))
-table_number = int(input("enter the table number:"))
-main_food = str(input("enter the main food:"))
-drink = str(input("enter your drink:"))
-print('customer name:' , customer_name)
-print('your table number:' , table_number)
-print('your main food:' , main_food)
-print('your drink:' , drink)
